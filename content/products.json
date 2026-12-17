@@ -21,6 +21,17 @@
       ]
     },
     {
+      "name": "JUNI SKIRT",
+      "price": 2500,
+      "material": "Lycra – 78% Recyceled polymid ECONYL, 22% extra long life elastan",
+      "sizing": "two",
+      "images": [
+        "/images/uploads/img_1314.jpeg",
+        "/images/uploads/img_1322.jpeg",
+        "/images/uploads/img_1316.jpeg"
+      ]
+    },
+    {
       "name": "LOVA DRESS",
       "price": 7000,
       "material": "Lycra – 78% Recyceled polymid ECONYL, 22% extra long life elastan",
@@ -40,17 +51,6 @@
       ]
     },
     {
-      "name": "VERA SKIRT",
-      "price": 2500,
-      "material": "Lycra – 78% Recyceled polymid ECONYL, 22% extra long life elastan",
-      "sizing": "two",
-      "images": [
-        "/images/uploads/img_1314.jpeg",
-        "/images/uploads/img_1322.jpeg",
-        "/images/uploads/img_1316.jpeg"
-      ]
-    },
-    {
       "sizing": "two",
       "name": "MIO SKIRT",
       "price": 2500,
@@ -58,16 +58,6 @@
       "images": [
         "/images/uploads/img_2190.jpeg",
         "/images/uploads/img_2200.jpeg"
-      ]
-    },
-    {
-      "name": "LANA TOP",
-      "price": 3500,
-      "material": "Lycra – 78% Recyceled polymid ECONYL, 22% extra long life elastan",
-      "sizing": "two",
-      "images": [
-        "/images/uploads/img_1266.jpeg",
-        "/images/uploads/img_1261.jpeg"
       ]
     },
     {
@@ -80,6 +70,16 @@
         "/images/uploads/img_0447.jpeg",
         "/images/uploads/img_0808.jpeg",
         "/images/uploads/facetune_09-09-2025-23-00-51.jpeg"
+      ]
+    },
+    {
+      "name": "LANA TOP",
+      "price": 3500,
+      "material": "Lycra – 78% Recyceled polymid ECONYL, 22% extra long life elastan",
+      "sizing": "two",
+      "images": [
+        "/images/uploads/img_1266.jpeg",
+        "/images/uploads/img_1261.jpeg"
       ]
     },
     {
