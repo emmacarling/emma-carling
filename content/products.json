@@ -51,6 +51,16 @@
       ]
     },
     {
+      "sizing": "two",
+      "name": "MIO SKIRT",
+      "price": 2500,
+      "material": "Lycra – 78% Recyceled polymid ECONYL, 22% extra long life elastan",
+      "images": [
+        "/images/uploads/img_2190.jpeg",
+        "/images/uploads/img_2200.jpeg"
+      ]
+    },
+    {
       "name": "LANA TOP",
       "price": 3500,
       "material": "Lycra – 78% Recyceled polymid ECONYL, 22% extra long life elastan",
