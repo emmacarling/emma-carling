@@ -32,7 +32,7 @@
     },
     {
       "name": "LYKKE DRESS",
-      "price": 8000,
+      "price": 7500,
       "material": "Lycra – 78% Recyceled polymid ECONYL, 22% extra long life elastan",
       "sizing": "two",
       "images": [
@@ -52,7 +52,7 @@
     },
     {
       "name": "LANA TOP",
-      "price": 3800,
+      "price": 3500,
       "material": "Lycra – 78% Recyceled polymid ECONYL, 22% extra long life elastan",
       "sizing": "two",
       "images": [
@@ -62,7 +62,7 @@
     },
     {
       "name": "VERA DRESS",
-      "price": 8000,
+      "price": 7500,
       "material": "Lycra – 78% Recyceled polymid ECONYL, 22% extra long life elastan",
       "sizing": "two",
       "images": [
@@ -83,7 +83,7 @@
     },
     {
       "name": "AWA SOCKS",
-      "price": 750,
+      "price": 600,
       "material": "80%Polyamid 20%Elastan",
       "sizing": "two",
       "images": [
@@ -99,7 +99,7 @@
     },
     {
       "name": "PIPPI SOCKS",
-      "price": 750,
+      "price": 600,
       "material": "Lycra – 78% Recyceled polymid ECONYL, 22% extra long life elastan",
       "sizing": "two",
       "images": [
